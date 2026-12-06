@@ -38,6 +38,7 @@ Every repository here is designed so both **humans** and **AI agents** can read 
 | Project | Pillar | Description | License |
 | :--- | :--- | :--- | :--- |
 | [**skillcraft**](https://github.com/craftlab-ai/skillcraft) | Skills · Multimodal AI | Turns a topic or script into a narrated 9:16 explainer video with word-synced captions, procedural SFX, and agent skill instructions. | MIT |
+| [**wondercraft**](https://github.com/craftlab-ai/wondercraft) | Skills · AI Tutor | Turns any topic, link, or notes into a 3-minute microlearning course with a Socratic AI tutor, XP, streaks, and FSRS spaced repetition. | MIT |
 | [**voxcraft**](https://github.com/craftlab-ai/voxcraft) | AI Voice · Neural TTS | Multi-voice AI script & audiobook engine: separates narrator and characters, supports neural `edge-tts` synthesis, and ships an agent skill guide. | MIT |
 | [**forma-skill**](https://github.com/craftlab-ai/forma-skill) | Skills · 3D &amp; CAD | Tested Forma-Pipe recipes and `--strict` verification workflows enabling AI coding agents to model watertight 3D parts. | MIT |
 | [**craftlab-ai.github.io**](https://github.com/craftlab-ai/craftlab-ai.github.io) | Lab Portal | Official static landing page and public index for CraftLab AI. | MIT |
