@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/craftlab-og.png" alt="CraftLab AI — Open AI Research · Skills · Harnesses · Agents" width="100%" />
+  <img src="https://raw.githubusercontent.com/craftlab-ai/.github/main/assets/craftlab-og.png" alt="CraftLab AI — Open AI Research · Skills · Harnesses · Agents" width="100%" />
 </p>
 
 <h1 align="center">CraftLab AI</h1>
@@ -13,7 +13,7 @@
   <a href="https://craftlab-ai.github.io/">Website</a> ·
   <a href="#research-pillars">Research Pillars</a> ·
   <a href="#active-projects">Active Projects</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="https://github.com/craftlab-ai/.github/blob/main/CONTRIBUTING.md">Contribute</a>
 </p>
 
 ---
@@ -47,4 +47,4 @@ Every repository here is designed so both **humans** and **AI agents** can read 
 1. **Open by default:** MIT-licensed code, public roadmaps, and transparent design notes.
 2. **Agent-ready docs:** Clear `README.md`, `SKILL.md` (where applicable), and deterministic verification commands.
 3. **Reproducible runs:** Prefer self-contained scripts, strict validation flags, and real outputs over unverified claims.
-4. **Community welcome:** Use our [Research &amp; Project Proposal](.github/ISSUE_TEMPLATE/research-proposal.yml) template to propose new skills, harnesses, or experiments.
+4. **Community welcome:** Use our [Research &amp; Project Proposal](https://github.com/craftlab-ai/.github/issues/new?template=research-proposal.yml) template to propose new skills, harnesses, or experiments.
