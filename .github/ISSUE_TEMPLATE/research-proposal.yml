@@ -1,0 +1,30 @@
+name: Research / Project Proposal
+description: Propose a new AI skill, agent harness, autonomous agent, or research experiment for CraftLab AI.
+title: "[Proposal]: "
+labels: ["proposal", "lab"]
+body:
+  - type: dropdown
+    id: pillar
+    attributes:
+      label: Lab Pillar
+      options:
+        - Skill (SKILL.md / agent capability)
+        - Harness (evaluation, runner, sandbox)
+        - Agent (autonomous workflow)
+        - Research / Prototype
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem & Hypothesis
+      description: What problem does this solve, and what makes it interesting to explore in the open?
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: How will we verify it works?
+      description: Tests, benchmarks, sample inputs/outputs, or evaluation criteria.
+    validations:
+      required: true

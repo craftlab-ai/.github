@@ -1,0 +1,19 @@
+name: Bug Report
+description: Report a bug, broken recipe, or failing check in a CraftLab AI repository.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the unexpected behavior clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      description: Exact command, input, and environment (OS, Python/Node/Rust version).
+    validations:
+      required: true
